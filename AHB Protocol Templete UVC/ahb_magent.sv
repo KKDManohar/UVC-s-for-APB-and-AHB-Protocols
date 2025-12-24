@@ -1,0 +1,29 @@
+class ahb_magent extends uvm_agent;
+`uvm_component_utils(ahb_magent)
+`NEW_COMP
+
+	ahb_mon mon;
+	ahb_drv drv;
+	ahb_sqr sqr;
+	ahb_cov cov;
+	
+	function void build_phase(uvm_phase phase);
+		super.build_phase(phase);
+		
+		mon = ahb_mon::type_id::create("mon",this);
+		drv = ahb_drv::type_id::create("drv",this);
+		sqr = ahb_sqr::type_id::create("sqr",this);
+		cov = ahb_cov::type_id::create("cov",this);
+		
+	endfunction
+	
+	function void connect_phase(uvm_phase phase);
+		super.connect_phase(phase);
+		
+		drv.seq_item_port.connect(sqr.seq_item_export);
+		
+	endfunction
+	
+	
+endclass
+

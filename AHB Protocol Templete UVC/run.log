@@ -1,0 +1,217 @@
+# ** Note: (vsim-220) 'C:/questasim64_2025.2_1/win64/../modelsim.ini' is used as the ini file.
+# vsim -voptargs="+acc" top "+UVM_TESTNAME=ahb_wr_rd_test" -l run.log "+UVM_TIMEOUT=5000" "+UVM_VERBOSITY=UVM_MEDIUM" 
+# Start time: 16:29:33 on Dec 05,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vopt-220) 'C:/questasim64_2025.2_1/win64/../modelsim.ini' is used as the ini file.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.top(fast)
+# Loading work.ahb_intf(fast__2)
+# Loading C:/questasim64_2025.2_1/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test ahb_wr_rd_test...
+# UVM_INFO @ 0: reporter [TIMOUTSET] '+UVM_TIMEOUT=5000' provided on the command line is being applied.
+# UVM_INFO test_lib.sv(9) @ 0: uvm_test_top [AHB_UVC] TEST : Build Phase
+# UVM_INFO test_lib.sv(16) @ 0: uvm_test_top [TB Hirearchy] --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               ahb_wr_rd_test          -     @470 
+#   env                      ahb_env                 -     @477 
+#     magent                 ahb_magent              -     @488 
+#       cov                  ahb_cov                 -     @642 
+#         analysis_imp       uvm_analysis_imp        -     @649 
+#       drv                  ahb_drv                 -     @510 
+#         rsp_port           uvm_analysis_port       -     @525 
+#         seq_item_port      uvm_seq_item_pull_port  -     @517 
+#       mon                  ahb_mon                 -     @503 
+#         ap_port            uvm_analysis_port       -     @658 
+#       sqr                  uvm_sequencer           -     @533 
+#         rsp_export         uvm_analysis_export     -     @540 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @634 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     sagent                 ahb_sagent              -     @495 
+#       mon                  ahb_mon                 -     @696 
+#         ap_port            uvm_analysis_port       -     @703 
+#       responder            ahb_responder           -     @673 
+#         rsp_port           uvm_analysis_port       -     @688 
+#         seq_item_port      uvm_seq_item_pull_port  -     @680 
+# --------------------------------------------------------------
+# 
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @724                                 
+#   addr                         integral  32    'h1e2861c9                           
+#   data                         integral  32    'h15bd600f                           
+#   wr_rd                        integral  1     'h1                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @735                                 
+#   addr                         integral  32    'ha4707533                           
+#   data                         integral  32    'h9f1274d8                           
+#   wr_rd                        integral  1     'h1                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @743                                 
+#   addr                         integral  32    'ha0374236                           
+#   data                         integral  32    'hf59690cd                           
+#   wr_rd                        integral  1     'h1                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @751                                 
+#   addr                         integral  32    'hb08295cb                           
+#   data                         integral  32    'haaa9f66c                           
+#   wr_rd                        integral  1     'h1                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @761                                 
+#   addr                         integral  32    'hf76ed690                           
+#   data                         integral  32    'hcb1aa26e                           
+#   wr_rd                        integral  1     'h1                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @769                                 
+#   addr                         integral  32    'h2b25bb19                           
+#   data                         integral  32    'hdd4d03d5                           
+#   wr_rd                        integral  1     'h0                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @777                                 
+#   addr                         integral  32    'hef271ba7                           
+#   data                         integral  32    'h1de4135b                           
+#   wr_rd                        integral  1     'h0                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @787                                 
+#   addr                         integral  32    'hc5f07263                           
+#   data                         integral  32    'hc4b0cb77                           
+#   wr_rd                        integral  1     'h0                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @795                                 
+#   addr                         integral  32    'h7d20c63b                           
+#   data                         integral  32    'h8e6f41eb                           
+#   wr_rd                        integral  1     'h0                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# ------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                
+# ------------------------------------------------------------------------------------
+# req                            ahb_tx    -     @803                                 
+#   addr                         integral  32    'hf00a2215                           
+#   data                         integral  32    'hb7d80564                           
+#   wr_rd                        integral  1     'h0                                  
+#   begin_time                   time      64    0                                    
+#   depth                        int       32    'd2                                  
+#   parent sequence (name)       string    9     wr_rd_seq                            
+#   parent sequence (full name)  string    37    uvm_test_top.env.magent.sqr.wr_rd_seq
+#   sequencer                    string    27    uvm_test_top.env.magent.sqr          
+# ------------------------------------------------------------------------------------
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [AHB_UVC]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [TB Hirearchy]     1
+# [TEST_DONE]     1
+# [TIMOUTSET]     1
+# ** Note: $finish    : C:/questasim64_2025.2_1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 100 ns  Iteration: 53  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2025.2_1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
